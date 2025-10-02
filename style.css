@@ -1,0 +1,140 @@
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.img-inicio {
+  background-image: url(imagenes/dragones_good.jpg);
+  height: 900px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.titulo {
+  text-align: center;
+  padding: 25%;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 300%;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 30vh;
+  font-size: 3.5rem;
+}
+
+.imagen-opaca {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    width: 100%;
+    max-width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.imagen {
+  height: 100vh;
+  object-fit: cover;
+  width: 100%;
+}
+
+.carousel-item {
+  border: 2px black;
+  height: 100vh;
+  min-height: 100px;
+  background: no-repeat center center scroll;
+  border-radius: 15px;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  overflow: hidden;
+}
+
+#Descripcion {
+  background-color: rgb(2, 89, 92);
+  color: #030303;
+  border-top: 3px solid #000000;
+  border-bottom: 3px solid #000000;
+}
+
+.tittle {
+  text-align: center;
+  font-size: 2.5rem;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+  margin-bottom: 20px;
+}
+
+.texto {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: justify;
+  color: #ddd;
+  margin-bottom: 40px;
+}
+
+.texto strong {
+  color: #ff6600;
+}
+
+#profesionales {
+  height: auto;
+  background-color: cadetblue;
+  padding-bottom: 30px;
+  object-fit: cover;
+  border-bottom: 3px solid #000000;
+}
+
+.tituloPersonaje { 
+  padding: 1%;
+  text-align: center;
+  font-size: 2.5rem;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  text-align: center;
+  color: rgb(0, 0, 0);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.card-img-top {
+  height: 450px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px 0;
+  color: orange;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card p {
+  padding: 0 15px 20px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.imagen-opaca {
+  background-color: rgba(0, 0, 0, 0.5);
+  height: 900px;
+  width: 100%;
+  position: absolute;
+}
+
+/* Uncial+Antiqua&family */
