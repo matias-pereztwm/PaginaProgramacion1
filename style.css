@@ -1,140 +1,182 @@
-.navbar-brand {
-  font-weight: bold;
-  font-size: 1.5rem;
+/* General */
+body {
+  font-family: 'Merriweather', serif;
+  background-color: #0a0a0f;
+  color: #eaeaea;
 }
 
+/* Navbar */
+.navbar {
+  transition: background-color 0.3s ease;
+}
+
+.navbar.scrolled {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+/* Hero Section */
 .img-inicio {
-  background-image: url(imagenes/dragones_good.jpg);
-  height: 900px;
-  background-repeat: no-repeat;
+  background-image: url('imagenes/dragones_good.jpg');
+  height: 100vh;
   background-size: cover;
   background-position: center;
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.titulo {
-  text-align: center;
-  padding: 25%;
-  font-family: 'Times New Roman', Times, serif;
-  font-size: 300%;
-  font-weight: bold;
-  text-transform: uppercase;
-  margin-top: 30vh;
-  font-size: 3.5rem;
 }
 
 .imagen-opaca {
-    background-color: rgba(0, 0, 0, 0.5);
-    height: 100%;
-    width: 100%;
-    max-width: 100%;
-    position: absolute;
-    top: 0;
-    left: 0;
-}
-
-.imagen {
-  height: 100vh;
-  object-fit: cover;
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 100%;
   width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
-.carousel-item {
-  border: 2px black;
-  height: 100vh;
-  min-height: 100px;
-  background: no-repeat center center scroll;
-  border-radius: 15px;
-  -webkit-background-size: cover;
-  -moz-background-size: cover;
-  overflow: hidden;
+.titulo {
+  color: #c9a227;
+  font-size: 4rem;
+  text-transform: uppercase;
+  font-family: 'Cinzel', serif;
+  text-shadow: 2px 2px 10px black;
 }
 
+.subtitulo {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-top: 20px;
+}
+
+/* Botón dinámico */
+.btn-inicio {
+  margin-top: 30px;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #c9a227, #b87333);
+  color: #000;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.btn-inicio:hover {
+  background: linear-gradient(90deg, #b87333, #c9a227);
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.7);
+}
+
+/* Descripción */
 #Descripcion {
-  background-color: rgb(2, 89, 92);
-  color: #030303;
-  border-top: 3px solid #000000;
-  border-bottom: 3px solid #000000;
+  background-color: #111827;
+  color: #eee;
+  padding: 60px 0;
 }
 
 .tittle {
-  text-align: center;
   font-size: 2.5rem;
-  font-family: 'Cinzel', serif;
-  font-weight: 700;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
   margin-bottom: 20px;
+  text-align: center;
+  color: #c9a227;
 }
 
-.texto {
-  font-size: 1.1rem;
-  line-height: 1.8;
-  text-align: justify;
-  color: #ddd;
-  margin-bottom: 40px;
+/* Carrusel */
+.carousel-inner img {
+  border-radius: 15px;
+  height: 400px;
+  object-fit: cover;
 }
 
-.texto strong {
-  color: #ff6600;
-}
-
+/* Personajes */
 #profesionales {
-  height: auto;
-  background-color: cadetblue;
-  padding-bottom: 30px;
-  object-fit: cover;
-  border-bottom: 3px solid #000000;
+  background: radial-gradient(circle at center, #0a0a0f 0%, #000 100%);
+  padding-bottom: 60px;
+  border-top: 2px solid #222;
+  border-bottom: 2px solid #222;
 }
 
-.tituloPersonaje { 
-  padding: 1%;
-  text-align: center;
-  font-size: 2.5rem;
-  font-family: 'Cinzel', serif;
-  font-weight: 700;
-  margin-bottom: 20px;
-}
-
-.card-title {
-  text-align: center;
-  color: rgb(0, 0, 0);
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-.card-img-top {
-  height: 450px;
-  object-fit: cover;
-}
-
-.card h3 {
-  margin: 15px 0;
-  color: orange;
-}
-
-.cards {
-  display: flex;
-  justify-content: space-around;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-
-.card p {
-  padding: 0 15px 20px;
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7);
 }
 
-.imagen-opaca {
-  background-color: rgba(0, 0, 0, 0.5);
-  height: 900px;
-  width: 100%;
-  position: absolute;
+.card-title {
+  text-align: center;
+  color: #c9a227;
+  font-weight: bold;
+  text-shadow: 1px 1px 4px #000;
 }
 
-/* Uncial+Antiqua&family */
+.card-img-top {
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Mundo y Galería */
+#mundo .card {
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+#mundo .card:hover {
+  transform: scale(1.05);
+}
+
+/* Contacto */
+form .btn {
+  background: #c9a227;
+  border: none;
+  color: #012;
+  font-weight: bold;
+}
+
+form .btn:hover {
+  background: #b87333;
+  color: #fff;
+}
+
+/* Footer */
+.footer {
+  font-size: 0.9rem;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .titulo {
+    font-size: 2.5rem;
+    padding: 0 10px;
+  }
+
+  .subtitulo {
+    font-size: 1.2rem;
+  }
+
+  .card-img-top {
+    height: 250px;
+  }
+}
+
+/* Títulos destacados */
+.tituloPersonaje {
+  padding: 1%;
+  text-align: center;
+  font-size: 3rem;
+  font-family: 'Cinzel', serif;
+  font-weight: 900;
+  margin-bottom: 40px;
+  color: #c9a227;
+  text-shadow: 2px 2px 8px #000, 0 0 10px #b87333;
+  position: relative;
+  animation: fadeIn
+}

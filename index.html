@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -9,176 +9,188 @@
     <link rel="stylesheet" href="biblioteca/bootstrap-5.0.2-dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="biblioteca/fontawesome-free-7.0.1-web/css/all.min.css">
     <link rel="stylesheet" href="biblioteca/aos-master/dist/aos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Merriweather&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark bg-body-tertiary">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">Oasis of Shadows</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#Inicio">INICIO</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#Descripcion">DESCRIPCIÓN</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#profesionales">GALERÍA</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#galeria">SOPORTE</a>
-                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="#Inicio">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Descripcion">DESCRIPCIÓN</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profesionales">PERSONAJES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#mundo">MUNDO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">SOPORTE</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <section id="Inicio" class="img-inicio">
-        <div class="imagen-opaca">
-            <div class="row">
-                <div class="col-md-12">
-                    <h1 class="titulo">
-                        <p style="color: white;">ADÉNTRATE EN UN MUNDO PELIGROSO</p>
-                    </h1>
+
+    <section id="Inicio" class="img-inicio d-flex align-items-center justify-content-center">
+        <div class="imagen-opaca d-flex flex-column justify-content-center align-items-center text-center">
+            <h1 class="titulo" data-aos="fade-down">ADÉNTRATE EN UN MUNDO PELIGROSO</h1>
+            <p class="subtitulo" data-aos="fade-up">Explora mazmorras, enfrenta dragones y forja tu leyenda</p>
+            <a href="#Descripcion" class="btn-inicio" data-aos="zoom-in">EXPLORAR AHORA</a>
+        </div>
+    </section>
+
+    <!-- Descripción + Carrusel -->
+    <section id="Descripcion" class="py-5">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6" data-aos="fade-right">
+                    <h2 class="tittle">ACERCA DEL JUEGO</h2>
+                    <p class="texto">
+                        Adéntrate en un mundo donde los dragones dominan los cielos y las sombras acechan en cada
+                        rincón. Explora vastas tierras llenas de misterios, descubre tesoros olvidados y enfrenta
+                        criaturas míticas que pondrán a prueba tu valentía. Forma parte de gremios poderosos, forja
+                        alianzas y participa en guerras épicas donde cada batalla puede cambiar el destino del reino.
+                    </p>
+                    <h3 class="tittle">Jugabilidad</h3>
+                    <p class="texto">
+                        Elige entre diversas clases de héroes, cada una con habilidades únicas: desde guerreros que
+                        enfrentan de frente al enemigo hasta magos que controlan los elementos. Participa en misiones
+                        cooperativas y aventuras épicas llenas de historia. Cada batalla forja tu camino hacia la
+                        leyenda.
+                    </p>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <div id="carouselJuego" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner rounded shadow">
+                            <div class="carousel-item active">
+                                <img src="imagenes/imagen_dragon_1.jpg" class="d-block w-100" alt="Dragón 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="imagenes/imagen_dragon_2.jpg" class="d-block w-100" alt="Dragón 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="imagenes/dragon-8840975.png" class="d-block w-100" alt="Dragón 3">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselJuego"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselJuego"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="Descripcion">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-md-6">
-                    <h1 class="tittle">ACERCA DEL JUEGO</h1>
-                    <p class="texto">Adéntrate en un mundo donde los dragones dominan los cielos y las sombras acechan
-                        en cada rincón. Nuestro MMORPG te invita a vivir una experiencia única: explora vastas tierras
-                        repletas de misterios, descubre tesoros olvidados y enfréntate a criaturas míticas que pondrán a
-                        prueba tu valentía.
-                        Forma parte de gremios poderosos, forja alianzas con héroes de todas partes del mundo y
-                        participa en guerras épicas donde cada batalla puede cambiar el destino del reino. La aventura
-                        te espera, ¿tendrás el coraje de escribir tu propia leyenda?
-
-                        Explora un mundo lleno de dragones, gremios y batallas épicas. Une fuerzas con
-                        otros héroes y conquista las mazmorras más desafiantes.
-                    </p>
-                    <h1 class="tittle">¿Como es nuestra jugabilidad?</h1>
-                    <p class="texto">La jugabilidad está diseñada para sumergirte en una experiencia dinámica y
-                        desafiante. Podrás elegir entre diversas clases de héroes, cada una con habilidades y estilos de
-                        combate únicos: desde el guerrero que enfrenta de frente al enemigo, hasta el mago que controla
-                        los elementos con poder devastador.
-                        Participa en misiones cooperativas junto a otros jugadores, completa campañas épicas cargadas de
-                        historia y aventúrate en mazmorras llenas de trampas, jefes legendarios y recompensas
-                        inigualables. Cada decisión cuenta, cada batalla forja tu camino y cada victoria te acerca a
-                        convertirte en una verdadera leyenda de los dragones.</p>
-                </div>
-                <div class="col-md-6">
-                    <div id="carouselExampleInterval" class="carousel slide ms-auto" data-bs-ride="carousel">
-                        <div class="carousel-inner imagen">
-                            <div class="carousel-item active" data-bs-interval="10000">
-                                <img src="imagenes/imagen_dragon_1.jpg" class="imagen d-block w-100" alt="">
-                            </div>
-                            <div class="carousel-item" data-bs-interval="10000">
-                                <img src="imagenes/ChatGPT Image 2 oct 2025, 17_03_40.png" class="imagen d-block w-100"
-                                    alt="">
-                            </div>
-                            <div class="carousel-item" data-bs-interval="10000">
-                                <img src="imagenes/imagen_dragon_2.jpg" class="imagen d-block w-100" alt="">
-                            </div>
+    <!-- Personajes -->
+    <section id="profesionales" class="py-5">
+        <div class="container">
+            <h2 class="tituloPersonaje text-center mb-5">PERSONAJES</h2>
+            <div class="row g-4">
+                <div class="col-md-4 d-flex align-items-stretch" data-aos="zoom-in">
+                    <div class="card shadow rounded">
+                        <img src="imagenes/snuja.jpg" class="card-img-top" alt="Cazador">
+                        <div class="card-body">
+                            <h5 class="card-title">CAZADOR</h5>
+                            <p class="card-text">Salju, ágil y precisa, domina el arte de la persecución. Con su
+                                ballesta nunca falla y su instinto cazador la convierte en un aliado letal.</p>
                         </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-4 d-flex align-items-stretch" data-aos="zoom-in">
+                    <div class="card shadow rounded">
+                        <img src="imagenes/sunju-woo-1.jpg" class="card-img-top" alt="Domador">
+                        <div class="card-body">
+                            <h5 class="card-title">DOMADOR</h5>
+                            <p class="card-text">Sunju se comunica con bestias salvajes y transforma monstruos en
+                                aliados de batalla con su báculo encantado.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 d-flex align-items-stretch" data-aos="zoom-in">
+                    <div class="card shadow rounded">
+                        <img src="imagenes/carrousel_nashe.jpg" class="card-img-top" alt="Rey Dragón">
+                        <div class="card-body">
+                            <h5 class="card-title">REY DRAGÓN</h5>
+                            <p class="card-text">Ignivor, soberano de los cielos ardientes. Su rugido hace temblar
+                                montañas y mares, dejando un reino de cenizas tras su vuelo.</p>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
     </section>
 
-    <!-- seccion profesionales -->
-    <section id="profesionales">
-        <h1 class="tituloPersonaje">PERSONAJES</h1>
-        <div class="container-fluid">
+    <!-- Mundo y Galería -->
+    <section id="mundo" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-5 tituloPersonaje">MUNDO Y GALERÍA</h2>
             <div class="row g-4">
-
-                <div class="col-md-4">
-                    <div class="card">
-                        <img src="imagenes/snuja.jpg" class="card-img-top" alt="...">
+                <!-- Mazmorras -->
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="card bg-secondary text-white shadow">
+                        <img src="imagenes/nature-1959229.jpg" class="card-img-top" alt="Mazmorra 1">
                         <div class="card-body">
-                            <h5 class="card-title">CAZADOR</h5>
-                            <p class="card-text">Salju, Ágil y precisa, domina el arte de la persecución en los parajes
-                                más
-                                hostiles. Con su ballesta nunca falla, y su instinto cazador la convierte en una aliada
-                                letal contra presas y enemigos por igual.</p>
+                            <h5 class="card-title">Bosque Sombrío</h5>
+                            <p class="card-text">Explora el bosque oscuro, enfrenta criaturas salvajes y consigue tus
+                                primeras armas legendarias.</p>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-4">
-                    <img src="imagenes/sunju-woo-1.jpg" class="card-img-top" alt="...">
-                    <div class="card">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card bg-secondary text-white shadow">
+                        <img src="imagenes/ai-generated-9303210.png" class="card-img-top" alt="Mazmorra 2">
                         <div class="card-body">
-                            <h5 class="card-title">DOMADOR</h5>
-                            <p class="card-text">
-                                Sunju es un viajero errante capaz de comunicarse con las bestias más salvajes. Con su
-                                báculo encantado y su inseparable dragón alado, ha aprendido a transformar a los
-                                monstruos en aliados de batalla.
+                            <h5 class="card-title">Cueva del Dragón</h5>
+                            <p class="card-text">Entra en la cueva del dragón y prueba tus habilidades contra enemigos
+                                míticos y trampas mortales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card bg-secondary text-white shadow">
+                        <img src="imagenes/imagen para mazmorras.jpg" class="card-img-top" alt="Mazmorra 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Castillo Abandonado</h5>
+                            <p class="card-text">Atrévete a recorrer el castillo abandonado y descubre tesoros
+                                escondidos mientras evitas trampas mortales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Galería añadida -->
+                <div class="col-md-4" data-aos="flip-left">
+                    <div class="card bg-secondary text-white shadow">
+                        <img src="imagenes/reinos perdidos visual.jpg" class="card-img-top" alt="Mazmorra">
+                        <div class="card-body">
+                            <h5 class="card-title">Reinos Perdidos</h5>
+                            <p class="card-text">Indaga sobre los reinos perdidos y desafía tu confianza luchando en
+                                ruinas antiguas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="flip-left" data-aos-delay="100">
+                    <div class="card bg-secondary text-white shadow">
+                        <img src="imagenes/cellar-6874572.jpg" class="card-img-top" alt="Mazmorra">
+                        <div class="card-body">
+                            <h5 class="card-title">Ecos de Dragones</h5>
+                            <p class="card-text">Siente el temblor y eco de dragones enjaulados en castillos olvidados.
                             </p>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-4">
-                    <img src="imagenes/carrousel_nashe.jpg" class="card-img-top" alt="...">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">REY DRAGON</h5>
-                            <p class="card-text">Ignivor. Soberano de los cielos ardientes, su rugido hace temblar
-                                montañas y mares.
-                                Nadie puede resistir el fuego de su cólera, pues donde vuela, deja
-                                tras de sí un reino de cenizas. Un alma de fuego.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-    </section>
-
-    <section id="galeria" class="py-5 bg-dark text-white">
-        <div class="container">
-            <h2 class="text-center mb-4"> GALERIA DE AVENTURAS</h2>
-            <div class="row g-4">
-
-                <div class="col-md-4" data-aos="zoom-in">
-                    <div class="card bg-secondary text-white">
-                        <img src="imagenes/corridor-4415517 (1).jpg" class="card-img-top" alt="Mazmorra">
-                        <div class="card-body">
-                            <h5 class="card-title">Reinos Perdidos</h5>
-                            <p class="card-text">Indaga sobre los reinos perdidos y desafia tu confianza luchando en las
-                                ruinas de la ciudad.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4" data-aos="zoom-in">
-                    <div class="card bg-secondary text-white">
-                        <img src="imagenes/cellar-6874572.jpg" class="card-img-top" alt="Mazmorra">
-                        <div class="card-body">
-                            <h5 class="card-title">Ecos de Dragones</h5>
-                            <p class="card-text">Siente el temblor y eco de los olvidados dragones enjaulados en un
-                                castillo aterrador.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="zoom-in">
-                    <div class="card bg-secondary text-white">
+                <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+                    <div class="card bg-secondary text-white shadow">
                         <img src="imagenes/jordan-7189712.jpg" class="card-img-top" alt="Mazmorra">
                         <div class="card-body">
                             <h5 class="card-title">Legado de Fuego</h5>
@@ -191,6 +203,7 @@
         </div>
     </section>
 
+    <!-- Contacto -->
     <section id="contacto" class="py-5">
         <div class="container">
             <h2 class="text-center mb-4">Contacto & Redes</h2>
@@ -211,16 +224,20 @@
         </div>
     </section>
 
+    <!-- Footer -->
     <footer class="footer bg-dark text-center text-white py-3">
         <p>&copy; 2025 Oasis of Shadows - Todos los derechos reservados</p>
     </footer>
 
-
     <script src="biblioteca/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
     <script src="biblioteca/aos-master/dist/aos.js"></script>
-    <script> AOS.init(); // inicializa animaciones </script>
-    <script src="biblioteca/fontawesome-free-7.0.1-web/js/all.min.js"></script>
-
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
 </body>
 
 </html>
